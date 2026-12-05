@@ -1,5 +1,5 @@
 // CanvasKeep service worker. Keep CACHE_NAME in sync with APP_VERSION in index.html.
-const CACHE_NAME = 'canvaskeep-v1.3.1';
+const CACHE_NAME = 'canvaskeep-v1.4.0';
 const FONT_CACHE = 'canvaskeep-fonts';
 const SHELL_URLS = [
   './',

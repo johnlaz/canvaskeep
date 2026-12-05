@@ -380,22 +380,6 @@ input,select,textarea{font-family:'Nunito',sans-serif;}
 .cdot.active{width:20px;border-radius:4px;background:var(--accent);}
 
 /* Stats */
-.stats-row{display:flex;gap:10px;padding:4px 18px 16px;flex-shrink:0;}
-.stat-c{flex:1;background:var(--card);border-radius:var(--rs);padding:13px 10px;text-align:center;border:1.5px solid var(--border);transition:background .3s;}
-.stat-n{font-family:'Fredoka One',cursive;font-size:26px;line-height:1;margin-bottom:3px;}
-
-/* Upload strip */
-.upload-strip{
-  margin:2px 18px 16px;background:var(--accent);border-radius:var(--r);
-  padding:16px 18px;display:flex;align-items:center;gap:13px;
-  cursor:pointer;box-shadow:var(--sha);transition:transform .15s;flex-shrink:0;
-}
-.upload-strip:hover{transform:translateY(-1px);}
-.us-ico{width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.2);display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0;}
-.us-t{font-family:'Fredoka One',cursive;font-size:15px;color:#fff;margin-bottom:2px;}
-.us-s{font-size:11px;color:rgba(255,255,255,.76);font-weight:600;}
-.us-arr{margin-left:auto;width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.2);display:flex;align-items:center;justify-content:center;}
-.us-arr svg{width:14px;height:14px;stroke:#fff;stroke-width:2.5;fill:none;}
 
 /* Timeline grid */
 .tgrid{display:grid;grid-template-columns:1fr 1fr;gap:11px;padding:4px 18px 24px;}
@@ -519,20 +503,6 @@ input,select,textarea{font-family:'Nunito',sans-serif;}
   display:block;
   object-fit:contain;
 }
-.studio-edit-overlay{
-  position:absolute;inset:0;background:rgba(8,8,24,.52);
-  display:none;align-items:center;justify-content:center;
-  cursor:pointer;backdrop-filter:blur(1px);
-  transition:opacity .2s;
-}
-.studio-edit-overlay.visible{display:flex;}
-.studio-edit-inner{
-  display:flex;flex-direction:column;align-items:center;gap:7px;
-  background:rgba(155,93,229,.22);border:1.5px solid rgba(155,93,229,.52);
-  border-radius:16px;padding:15px 28px;
-}
-.studio-edit-inner svg{width:26px;height:26px;stroke:#C499FF;stroke-width:2;fill:none;}
-.studio-edit-inner span{font-size:12px;font-weight:800;color:#C499FF;letter-spacing:.5px;text-transform:uppercase;}
 .museum-plaque{
   background:linear-gradient(180deg,#130E28 0%,#080818 100%);
   padding:12px 16px 14px;
@@ -665,16 +635,8 @@ input,select,textarea{font-family:'Nunito',sans-serif;}
 /* ══════════════════════════════════════
    SETTINGS SHEET
 ══════════════════════════════════════ */
-.settings-nav{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:16px 22px 0;}
-.snav-card{
-  background:var(--soft);border-radius:var(--rs);padding:14px;cursor:pointer;
-  border:1.5px solid var(--border);display:flex;flex-direction:column;gap:4px;
-  transition:background .15s;
-}
-.snav-card:hover{background:var(--border);}
-.snav-ico{font-size:22px;margin-bottom:2px;}
-.snav-t{font-size:13px;font-weight:800;color:var(--text);}
-.snav-d{font-size:11px;color:var(--text2);}
+.adv summary{cursor:pointer;list-style:none;display:block;padding:4px 0;}
+.adv summary::-webkit-details-marker{display:none;}
 
 /* ══════════════════════════════════════
    KID FORM SHEET
@@ -912,15 +874,6 @@ input,select,textarea{font-family:'Nunito',sans-serif;}
   color:var(--muted);font-size:16px;cursor:pointer;display:none;padding:2px;line-height:1;
 }
 .gallery-search-clear.visible{display:block;}
-.gallery-sort-btn{
-  flex-shrink:0;width:38px;height:38px;border-radius:50%;
-  background:var(--soft);border:1.5px solid var(--inpborder);
-  display:flex;align-items:center;justify-content:center;cursor:pointer;
-  transition:all .15s;position:relative;
-}
-.gallery-sort-btn.active{background:var(--accent);border-color:var(--accent);}
-.gallery-sort-btn svg{width:16px;height:16px;stroke:currentColor;stroke-width:2;fill:none;}
-.gallery-sort-btn.active svg{stroke:#fff;}
 /* Sort/filter pill row */
 .gallery-filter-pills{
   display:flex;gap:7px;padding:8px 18px 0;overflow-x:auto;scrollbar-width:none;flex-shrink:0;
@@ -1343,9 +1296,9 @@ input,select,textarea{font-family:'Nunito',sans-serif;}
       </div>
       <div class="intro-slide s1">
         <div class="intro-hero">📸<span class="ibadge">📦</span></div>
-        <div class="intro-tag">Box Clearer Mode</div>
+        <div class="intro-tag">Add a Whole Stack</div>
         <h1 class="intro-h1">Clear years of art boxes in one afternoon</h1>
-        <p class="intro-p">Set a date, snap, crop, save — camera reopens instantly. No typing, no fuss. One sitting to digitize an entire childhood.</p>
+        <p class="intro-p">Take photos of a stack of art, check them, and save them all at once.</p>
       </div>
       <div class="intro-slide s2">
         <div class="intro-hero">🏛️<span class="ibadge">⭐</span></div>
@@ -1407,7 +1360,7 @@ input,select,textarea{font-family:'Nunito',sans-serif;}
       <svg viewBox="0 0 24 24"><circle cx="9" cy="7" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M2 21c0-4 3.1-7 7-7s7 3 7 7"/><path d="M17 13c2.5 0 5 1.5 5 5"/></svg>Kids
     </button>
     <button class="bnav-item" data-screen="upload">
-      <svg viewBox="0 0 24 24"><path d="M4 14.899A7 7 0 1115.71 8h1.79a4.5 4.5 0 012.5 8.242"/><path d="M12 12v9M8 17l4-4 4 4"/></svg>Upload
+      <svg viewBox="0 0 24 24"><path d="M4 14.899A7 7 0 1115.71 8h1.79a4.5 4.5 0 012.5 8.242"/><path d="M12 12v9M8 17l4-4 4 4"/></svg>Add Art
     </button>
   </nav>
 </div>
@@ -1444,7 +1397,7 @@ input,select,textarea{font-family:'Nunito',sans-serif;}
       <svg viewBox="0 0 24 24"><circle cx="9" cy="7" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M2 21c0-4 3.1-7 7-7s7 3 7 7"/><path d="M17 13c2.5 0 5 1.5 5 5"/></svg>Kids
     </button>
     <button class="bnav-item" data-screen="upload">
-      <svg viewBox="0 0 24 24"><path d="M4 14.899A7 7 0 1115.71 8h1.79a4.5 4.5 0 012.5 8.242"/><path d="M12 12v9M8 17l4-4 4 4"/></svg>Upload
+      <svg viewBox="0 0 24 24"><path d="M4 14.899A7 7 0 1115.71 8h1.79a4.5 4.5 0 012.5 8.242"/><path d="M12 12v9M8 17l4-4 4 4"/></svg>Add Art
     </button>
   </nav>
 </div>
@@ -1467,12 +1420,6 @@ input,select,textarea{font-family:'Nunito',sans-serif;}
       <div class="museum-frame-glow" id="museumFrameGlow">
         <div class="museum-frame" id="museumFrame">
           <div class="museum-art" id="museumArt"><span style="font-size:100px">🎨</span></div>
-          <div class="studio-edit-overlay" id="studioEditOverlay" onclick="studioEditCurrent()">
-            <div class="studio-edit-inner">
-              <svg viewBox="0 0 24 24"><path d="M11 4H4a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 013 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
-              <span>Edit Artwork</span>
-            </div>
-          </div>
         </div>
         <div class="museum-plaque" id="museumPlaque">
           <div class="plaque-title" id="plaqueTitle">Artwork</div>
@@ -1480,7 +1427,7 @@ input,select,textarea{font-family:'Nunito',sans-serif;}
           <div class="plaque-notes" id="plaqueNotes"></div>
           <button class="plaque-edit-btn" id="plaqueEditBtn" onclick="studioEditCurrent()">
             <svg viewBox="0 0 24 24"><path d="M11 4H4a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 013 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
-            Edit this artwork
+            Edit
           </button>
         </div>
       </div>
@@ -1511,20 +1458,19 @@ input,select,textarea{font-family:'Nunito',sans-serif;}
 ════════════════════════════════════ -->
 <div class="screen right" id="scr-upload">
   <div class="top-bar">
-    <div class="logo"><span class="logo-dot"></span>Upload</div>
+    <div class="logo"><span class="logo-dot"></span>Add Art</div>
   </div>
   <div class="scr-body padnav" id="uploadBody">
     <div class="upload-hero">
       <div style="font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:1px;color:var(--accent);margin-bottom:6px">Add Artwork</div>
       <div style="font-family:'Fredoka One',cursive;font-size:22px;color:var(--text);margin-bottom:6px">How do you want to add art?</div>
-      <div style="font-size:13px;color:var(--text2);text-align:center;line-height:1.5;max-width:300px">Add one piece at a time, or take several photos and save them all together.</div>
     </div>
     <!-- Fast Snap card -->
     <div onclick="navigate('fastsnap')" style="margin:10px 18px 0;background:linear-gradient(135deg,rgba(155,93,229,.15),rgba(78,205,196,.10));border:1.5px solid rgba(155,93,229,.30);border-radius:var(--rs);padding:14px 16px;display:flex;align-items:center;gap:13px;cursor:pointer;transition:transform .15s" onmouseover="this.style.transform='translateY(-1px)'" onmouseout="this.style.transform=''">
       <div style="width:44px;height:44px;border-radius:50%;background:var(--accent);display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0">⚡</div>
       <div>
-        <div style="font-family:'Fredoka One',cursive;font-size:15px;color:var(--text)">Add Several at Once</div>
-        <div style="font-size:11px;color:var(--text2);margin-top:2px">Take up to 15 photos, check them, then save them all</div>
+        <div style="font-family:'Fredoka One',cursive;font-size:15px;color:var(--text)">Take Photos</div>
+        <div style="font-size:11px;color:var(--text2);margin-top:2px">One piece or a whole stack. Check them, then save.</div>
       </div>
       <div style="margin-left:auto;color:var(--muted)">
         <svg viewBox="0 0 24 24" style="width:16px;height:16px;stroke:currentColor;stroke-width:2;fill:none"><path d="M9 18l6-6-6-6"/></svg>
@@ -1538,36 +1484,6 @@ input,select,textarea{font-family:'Nunito',sans-serif;}
       </div>
       <div style="margin-left:auto;color:var(--muted)"><svg viewBox="0 0 24 24" style="width:16px;height:16px;stroke:currentColor;stroke-width:2;fill:none"><path d="M9 18l6-6-6-6"/></svg></div>
     </div>
-    <div style="padding:14px 18px 0;font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.8px;color:var(--muted)">One at a Time</div>
-
-    <div style="padding:14px 18px 0">
-      <div class="field"><label>Child</label>
-        <select id="uploadKidSel"><option value="">— select child —</option></select>
-      </div>
-      <div class="field"><label>Default Date</label>
-        <input type="date" id="uploadDate">
-      </div>
-    </div>
-
-    <div style="padding:0 18px 10px">
-      <div class="upload-session-bar" id="uploadSessionBar" style="display:none">
-        <div><div class="usb-tag">Child</div><div class="usb-val" id="usbKid">—</div></div>
-        <div class="usb-sep"></div>
-        <div><div class="usb-tag">Date</div><div class="usb-val" id="usbDate">—</div></div>
-        <div class="usb-sep"></div>
-        <div><div class="usb-tag">Saved</div><div class="usb-val" id="usbCount" style="color:var(--sky)">0</div></div>
-      </div>
-    </div>
-
-    <!-- Drop zone -->
-    <label class="upload-drop" id="uploadDrop" for="fileInput">
-      <div class="upload-drop-ico">📸</div>
-      <div class="upload-drop-t">Tap to snap or choose files</div>
-      <div class="upload-drop-s">JPG, PNG, HEIC supported</div>
-    </label>
-    <input type="file" id="fileInput" accept="image/*" multiple capture="environment" style="display:none">
-
-    <div class="upload-queue" id="uploadQueue"></div>
   </div>
   <nav class="bot-nav">
     <button class="bnav-item" data-screen="gallery">
@@ -1577,7 +1493,7 @@ input,select,textarea{font-family:'Nunito',sans-serif;}
       <svg viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="14" rx="2"/><path d="M8 6V4a2 2 0 014 0v2M16 6V4a2 2 0 00-4 0v2"/><path d="M12 12v4M10 14h4"/></svg>Studio
     </button>
     <div class="bnav-fab">
-      <button aria-label="Take or choose a photo" class="fab" onclick="document.getElementById('fileInput').click()">
+      <button aria-label="Take photos" class="fab" onclick="navigate('fastsnap')">
         <svg viewBox="0 0 24 24"><path d="M23 19a2 2 0 01-2 2H3a2 2 0 01-2-2V8a2 2 0 012-2h4l2-3h6l2 3h4a2 2 0 012 2z"/><circle cx="12" cy="13" r="4"/></svg>
       </button>
     </div>
@@ -1585,7 +1501,7 @@ input,select,textarea{font-family:'Nunito',sans-serif;}
       <svg viewBox="0 0 24 24"><circle cx="9" cy="7" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M2 21c0-4 3.1-7 7-7s7 3 7 7"/><path d="M17 13c2.5 0 5 1.5 5 5"/></svg>Kids
     </button>
     <button class="bnav-item active" data-screen="upload">
-      <svg viewBox="0 0 24 24"><path d="M4 14.899A7 7 0 1115.71 8h1.79a4.5 4.5 0 012.5 8.242"/><path d="M12 12v9M8 17l4-4 4 4"/></svg>Upload
+      <svg viewBox="0 0 24 24"><path d="M4 14.899A7 7 0 1115.71 8h1.79a4.5 4.5 0 012.5 8.242"/><path d="M12 12v9M8 17l4-4 4 4"/></svg>Add Art
     </button>
   </nav>
 </div>
@@ -1598,7 +1514,7 @@ input,select,textarea{font-family:'Nunito',sans-serif;}
     <button aria-label="Back" class="back-btn" id="fsnapBack">
       <svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg>
     </button>
-    <div class="logo" style="font-size:18px;margin:0 auto"><span class="logo-dot"></span>Add Several at Once</div>
+    <div class="logo" style="font-size:18px;margin:0 auto"><span class="logo-dot"></span>Take Photos</div>
     <div style="width:36px"></div>
   </div>
 
@@ -1617,12 +1533,6 @@ input,select,textarea{font-family:'Nunito',sans-serif;}
       <div class="field" style="flex:1"><label>School Year</label>
         <select id="fsnapYearSel">
           <option value="">— year —</option>
-          <option value="2020-2021">2020–2021</option>
-          <option value="2021-2022">2021–2022</option>
-          <option value="2022-2023">2022–2023</option>
-          <option value="2023-2024">2023–2024</option>
-          <option value="2024-2025">2024–2025</option>
-          <option value="2025-2026">2025–2026</option>
         </select>
       </div>
     </div>
@@ -1835,22 +1745,6 @@ input,select,textarea{font-family:'Nunito',sans-serif;}
       </button>
     </div>
 
-    <!-- Quick Nav Cards -->
-    <div class="settings-nav">
-      <div class="snav-card" onclick="navigate('kids');closeSettings()">
-        <div class="snav-ico">👧</div><div class="snav-t">Kids</div><div class="snav-d">Add or edit profiles</div>
-      </div>
-      <div class="snav-card" onclick="navigate('studio');closeSettings()">
-        <div class="snav-ico">🏛️</div><div class="snav-t">Studio</div><div class="snav-d">Museum exhibit mode</div>
-      </div>
-      <div class="snav-card" onclick="navigate('upload');closeSettings()">
-        <div class="snav-ico">📸</div><div class="snav-t">Upload</div><div class="snav-d">Add new artwork</div>
-      </div>
-      <div class="snav-card" onclick="replayIntro()">
-        <div class="snav-ico">👋</div><div class="snav-t">Walkthrough</div><div class="snav-d">Replay intro slides</div>
-      </div>
-    </div>
-
     <!-- Appearance -->
     <div class="sheet-sec">
       <span class="caption">Appearance</span>
@@ -1867,24 +1761,6 @@ input,select,textarea{font-family:'Nunito',sans-serif;}
       </div>
     </div>
 
-    <!-- Edit / Unlock -->
-    <div class="sheet-sec" style="margin-top:6px">
-      <span class="caption">Edit Mode</span>
-      <div class="row">
-        <div class="row-info">
-          <div class="rn">🔓 Unlock Editing</div>
-          <div class="rd">Show edit controls in the Studio so you can update notes, retake a photo, or change the title of any artwork.</div>
-        </div>
-        <label class="tog"><input aria-label="Allow editing in Studio" type="checkbox" id="unlockToggle"><div class="tog-track"></div><div class="tog-thumb"></div></label>
-      </div>
-      <div id="unlockModeInfo" style="display:none;padding:10px 0 4px">
-        <div style="background:rgba(155,93,229,.10);border:1px solid rgba(155,93,229,.25);border-radius:10px;padding:10px 14px;display:flex;gap:9px;align-items:flex-start">
-          <span style="font-size:16px;flex-shrink:0">✏️</span>
-          <div style="font-size:12px;color:var(--text2);line-height:1.5">Unlock mode is <strong style="color:var(--accent)">on</strong>. In the Studio, tap the art image or the "Edit this artwork" button on the plaque to edit notes, retake the photo, or rename.</div>
-        </div>
-      </div>
-    </div>
-
     <!-- Backup & Restore -->
     <div class="sheet-sec" style="margin-top:6px">
       <span class="caption">Backup & Restore</span>
@@ -1897,11 +1773,50 @@ input,select,textarea{font-family:'Nunito',sans-serif;}
         <button class="btn btn-soft" style="padding:8px 14px;font-size:12px;white-space:nowrap" onclick="document.getElementById('importInput').click()">Restore</button>
       </div>
       <input type="file" id="importInput" accept=".json,application/json" style="display:none" onchange="restoreBackup(this)">
+      <button class="btn btn-soft btn-full" id="settingsDriveConnectBtn" onclick="closeSettings();signInWithGoogle()" style="margin-top:10px">☁️ Connect Google Drive</button>
+      <div id="driveConnected" style="display:none;margin-top:12px">
+      <div class="drive-status" id="driveStatusRow">
+    <div class="drive-avatar-ph" id="driveAvatarPh">?</div>
+    <div class="drive-info">
+      <div class="drive-name" id="driveUserName">Not signed in</div>
+      <div class="drive-sync" id="driveSyncStatus">Tap below to connect</div>
+    </div>
+  </div>
+  <button class="btn btn-soft btn-full" id="driveBackupNowBtn" style="margin-bottom:8px">Back Up to Drive</button>
+        <button class="btn btn-soft btn-full" id="driveRestoreBtn" style="margin-bottom:8px">Restore From Drive</button>
+        <button class="btn btn-soft btn-full" id="driveSignOutBtn">Sign Out of Google</button>
+      </div>
     </div>
 
-    <!-- Data Management -->
-    <div class="sheet-sec" style="margin-top:6px">
-      <span class="caption">Data Management</span>
+    <div class="sheet-sec">
+  <span class="caption">Gallery Tools</span>
+  <button class="btn btn-soft btn-full" onclick="closeSettings();openSlideshow(filteredArts())" style="margin-bottom:8px">
+    <svg viewBox="0 0 24 24" style="width:16px;height:16px;stroke:currentColor;stroke-width:2;fill:none"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+    Start Slideshow
+  </button>
+  <button class="btn btn-soft btn-full" onclick="closeSettings();startYearReview()" style="margin-bottom:8px">
+    <svg viewBox="0 0 24 24" style="width:16px;height:16px;stroke:currentColor;stroke-width:2;fill:none"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+    Last 12 Months in Review
+  </button>
+  <button class="btn btn-soft btn-full" onclick="closeSettings();openYearbook()">
+    <svg viewBox="0 0 24 24" style="width:16px;height:16px;stroke:currentColor;stroke-width:2;fill:none"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+    Year-End Memory Book
+  </button>
+</div>
+<div class="sheet-sec" style="margin-top:8px">
+  <span class="caption">Install App</span>
+  <button id="installPWABtn" class="btn btn-accent btn-full" onclick="installCanvasKeep()" style="display:none;margin-bottom:12px">
+    <svg viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+    Add CanvasKeep to Home Screen
+  </button>
+  <div style="font-size:11px;color:var(--muted);text-align:center;line-height:1.55">On iOS: tap Share → Add to Home Screen<br>On Android/Chrome: tap the install banner above</div>
+</div>
+<details class="sheet-sec adv">
+  <summary class="caption">Advanced ▾</summary>
+      <div class="row">
+        <div class="row-info"><div class="rn">👋 Replay Walkthrough</div><div class="rd">See the welcome screens again.</div></div>
+        <button class="btn btn-soft" style="padding:8px 14px;font-size:12px" onclick="replayIntro()">Replay</button>
+      </div>
       <div class="row">
         <div class="row-info">
           <div class="rn" style="color:var(--coral)">🧹 Remove Sample Artwork</div>
@@ -1916,50 +1831,7 @@ input,select,textarea{font-family:'Nunito',sans-serif;}
         </div>
         <button class="btn btn-danger" style="padding:8px 14px;font-size:12px;white-space:nowrap" onclick="confirmWipeAll()">Wipe</button>
       </div>
-    </div>
-
-    <div class="sheet-sec">
-  <span class="caption">Gallery Tools</span>
-  <button class="btn btn-soft btn-full" onclick="closeSettings();openSlideshow(filteredArts())" style="margin-bottom:8px">
-    <svg viewBox="0 0 24 24" style="width:16px;height:16px;stroke:currentColor;stroke-width:2;fill:none"><polygon points="5 3 19 12 5 21 5 3"/></svg>
-    Start Slideshow
-  </button>
-  <button class="btn btn-soft btn-full" onclick="closeSettings();startYearReview()" style="margin-bottom:8px">
-    <svg viewBox="0 0 24 24" style="width:16px;height:16px;stroke:currentColor;stroke-width:2;fill:none"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-    Last 12 Months in Review
-  </button>
-  <button class="btn btn-soft btn-full" id="settingsDriveConnectBtn" onclick="closeSettings();signInWithGoogle()" style="margin-bottom:8px;display:none">
-    <svg viewBox="0 0 24 24" style="width:15px;height:15px;stroke:currentColor;stroke-width:2;fill:none"><polyline points="16 16 12 12 8 16"/><line x1="12" y1="12" x2="12" y2="21"/><path d="M20.39 18.39A5 5 0 0 0 18 9h-1.26A8 8 0 1 0 3 16.3"/></svg>
-    Connect Google Drive
-  </button>
-  <button class="btn btn-soft btn-full" onclick="closeSettings();openYearbook()">
-    <svg viewBox="0 0 24 24" style="width:16px;height:16px;stroke:currentColor;stroke-width:2;fill:none"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
-    Year-End Memory Book
-  </button>
-</div>
-<div class="sheet-sec" id="driveSettingsSection" style="display:none">
-  <span class="caption">Google Drive Backup</span>
-  <div class="drive-status" id="driveStatusRow">
-    <div class="drive-avatar-ph" id="driveAvatarPh">?</div>
-    <div class="drive-info">
-      <div class="drive-name" id="driveUserName">Not signed in</div>
-      <div class="drive-sync" id="driveSyncStatus">Tap below to connect</div>
-    </div>
-  </div>
-  <button class="btn btn-soft btn-full" id="driveBackupNowBtn" style="margin-bottom:8px">
-    <svg viewBox="0 0 24 24" style="width:15px;height:15px;stroke:currentColor;stroke-width:2;fill:none"><polyline points="16 16 12 12 8 16"/><line x1="12" y1="12" x2="12" y2="21"/><path d="M20.39 18.39A5 5 0 0 0 18 9h-1.26A8 8 0 1 0 3 16.3"/></svg>
-    Back Up Now
-  </button>
-  <button class="btn btn-soft btn-full" id="driveSignOutBtn">Sign Out of Google</button>
-</div>
-<div class="sheet-sec" style="margin-top:8px">
-  <span class="caption">Install App</span>
-  <button id="installPWABtn" class="btn btn-accent btn-full" onclick="installCanvasKeep()" style="display:none;margin-bottom:12px">
-    <svg viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-    Add CanvasKeep to Home Screen
-  </button>
-  <div style="font-size:11px;color:var(--muted);text-align:center;line-height:1.55">On iOS: tap Share → Add to Home Screen<br>On Android/Chrome: tap the install banner above</div>
-</div>
+</details>
 <div style="padding:20px 22px 8px;font-size:11px;color:var(--muted);text-align:center">
   CanvasKeep v<span id="appVersion"></span> · All data stored locally on your device<br>
   <span id="storageEstimate" style="color:var(--accent);font-weight:800"></span>
@@ -1984,7 +1856,7 @@ input,select,textarea{font-family:'Nunito',sans-serif;}
     <div class="sheet-sec">
       <div class="field"><label>Name</label><input aria-label="e.g. Leo" type="text" id="kfName" placeholder="e.g. Leo"></div>
       <div class="field"><label>Birthday</label><input type="date" id="kfBday"></div>
-      <div class="field"><label>School Start Date</label><input aria-label="First day of kindergarten" type="date" id="kfSchool" placeholder="First day of kindergarten"></div>
+      <div class="field"><label for="kfGrade">Grade this school year</label><select id="kfGrade"></select><div style="font-size:11px;color:var(--text2);margin-top:5px">Moves up on its own each August. Older artwork gets the grade from that year.</div></div>
       <div class="field"><label>Avatar Emoji</label>
         <div class="emoji-picker" id="emojiPicker">
           <div class="ep-opt selected" data-e="🦁">🦁</div>
@@ -2050,7 +1922,7 @@ input,select,textarea{font-family:'Nunito',sans-serif;}
     <div class="framing-tool-tabs">
       <button class="framing-tool-tab active" data-panel="crop">✂️ Crop</button>
       <button class="framing-tool-tab" data-panel="rotate">↻ Rotate</button>
-      <button class="framing-tool-tab" data-panel="keystone">⬡ Keystone</button>
+      <button class="framing-tool-tab" data-panel="keystone">⬡ Fix Angle</button>
     </div>
 
     <!-- Crop panel -->
@@ -2082,7 +1954,7 @@ input,select,textarea{font-family:'Nunito',sans-serif;}
     <!-- Keystone panel -->
     <div class="framing-tool-panel" id="panel-keystone">
       <div class="ftool-label">
-        <span>Horizontal Keystone</span>
+        <span>Side to side</span>
         <span class="ftool-val" id="ksHVal">0</span>
       </div>
       <input type="range" class="ftool-slider" id="ksHSlider"
@@ -2090,14 +1962,14 @@ input,select,textarea{font-family:'Nunito',sans-serif;}
              oninput="framingKsH=parseInt(this.value);document.getElementById('ksHVal').textContent=this.value;drawFramingCanvas();">
       <div style="margin-bottom:12px"></div>
       <div class="ftool-label">
-        <span>Vertical Keystone</span>
+        <span>Top to bottom</span>
         <span class="ftool-val" id="ksVVal">0</span>
       </div>
       <input type="range" class="ftool-slider" id="ksVSlider"
              min="-80" max="80" step="1" value="0"
              oninput="framingKsV=parseInt(this.value);document.getElementById('ksVVal').textContent=this.value;drawFramingCanvas();">
       <div style="font-size:11px;color:rgba(238,232,255,.4);text-align:center;margin-top:8px">
-        Fix photos taken at an angle. Drag left/right for horizontal taper.
+        For photos taken at an angle. Slide until the edges look straight.
       </div>
     </div>
   </div>
@@ -2231,12 +2103,12 @@ input,select,textarea{font-family:'Nunito',sans-serif;}
 ════════════════════════════════════ -->
 <script>
 /* ══ CONSTANTS ══ */
-const GRADS=['Preschool','Preschool','Preschool','Kindergarten','1st Grade','2nd Grade','3rd Grade','4th Grade','5th Grade','6th Grade','7th Grade','8th Grade'];
+const GRADES=['Preschool','Pre-K','Kindergarten','1st Grade','2nd Grade','3rd Grade','4th Grade','5th Grade','6th Grade','7th Grade','8th Grade','9th Grade','10th Grade','11th Grade','12th Grade','Graduated'];
 const FILLS=['g1','g2','g3','g4','g5','g6','g7','g8'];
 const ACCENT_VARS={grape:'#9B5DE5',coral:'#FF6B6B',sky:'#4ECDC4',sun:'#FFD166'};
-const APP_VERSION='1.3.1'; // keep in sync with CACHE_NAME in sw.js
+const APP_VERSION='1.4.0'; // keep in sync with CACHE_NAME in sw.js
 /* Optional sample gallery — only loaded when the user taps "Load Sample Artwork" */
-const SAMPLE_KID={id:'sample_kid_1',name:'Cathy',emoji:'🦋',color:'#FFD166',colorText:'#7A5B00',bday:'2022-03-30',schoolStart:'2027-08-15',isSample:true};
+const SAMPLE_KID={id:'sample_kid_1',name:'Cathy',emoji:'🦋',color:'#FFD166',colorText:'#7A5B00',bday:'2022-03-30',gradeIdx:1,gradeYear:2026,isSample:true};
 const SAMPLE_ART_META=[
   {file:'lightning-mcqueen',title:'Lightning McQueen',date:'2026-09-30',notes:'',emoji:'🏎️',fav:true},
   {file:'dino-painting',title:'Dino Painting',date:'2026-09-24',notes:'Dinosaur swimming in the water 🌊',emoji:'🦖',fav:true},
@@ -2280,7 +2152,6 @@ let studioArtList=[];
 let selectedEmoji='🦁';
 let selectedAvColor='#FFD166,#7A5B00';
 let artImgData=null;
-let uploadSavedCount=0;
 
 /* ══ INDEXEDDB STORAGE ══════════════════════════════════════════════
    Two object stores:
@@ -2412,19 +2283,27 @@ function ageAt(bday,date){
   if(m<0){y--;m+=12;}
   return y>0?`${y} yr${y!==1?'s':''} ${m} mo`:`${m} mo`;
 }
-function gradeAt(schoolStart,date){
-  if(!schoolStart||!date)return'—';
-  const s=new Date(schoolStart+'T00:00:00'),d=new Date(date+'T00:00:00');
-  if(d<s)return'Pre-School';
-  let y=d.getFullYear()-s.getFullYear();
-  if(d.getMonth()<s.getMonth()||(d.getMonth()===s.getMonth()&&d.getDate()<s.getDate()))y--;
-  return GRADS[Math.min(y+3,GRADS.length-1)]||'Graduate';
+// Local calendar date (toISOString is UTC and gives "tomorrow" on US evenings)
+function today(){const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');}
+// School year is named by the fall it starts in; it rolls over August 1
+function schoolYear(date){const d=new Date(date+'T00:00:00');return d.getMonth()>=7?d.getFullYear():d.getFullYear()-1;}
+// Position in GRADES for a child on a date. Older profiles only have a school start date (= start of Kindergarten).
+function gradeIndex(k,date){
+  if(!k||!date)return null;
+  if(Number.isInteger(k.gradeIdx))return k.gradeIdx+schoolYear(date)-k.gradeYear;
+  if(!k.schoolStart)return null;
+  const s=new Date(k.schoolStart+'T00:00:00');
+  return 2+schoolYear(date)-(s.getMonth()>=6?s.getFullYear():s.getFullYear()-1);
+}
+function gradeAt(k,date){
+  const i=gradeIndex(k,date);
+  return i===null?'—':GRADES[Math.max(0,Math.min(i,GRADES.length-1))];
 }
 function kidById(id){return DB.kids.find(k=>k.id===id);}
 function artsForKid(id){return DB.arts.filter(a=>a.kidId===id);}
 function filteredArts(){return curKidFilter==='all'?DB.arts:DB.arts.filter(a=>a.kidId===curKidFilter);}
 function gradClass(g){
-  const m={'Pre-School':'pre','Preschool':'pre','Kindergarten':'k','1st Grade':'1st','2nd Grade':'2nd'};
+  const m={'Preschool':'pre','Pre-K':'pre','Kindergarten':'k','1st Grade':'1st','2nd Grade':'2nd'};
   return 'era-'+(m[g]||'pre');
 }
 
@@ -2464,7 +2343,6 @@ function navigate(to){
   if(to==='gallery')renderGallery();
   if(to==='kids')renderKids();
   if(to==='studio')renderStudio();
-  if(to==='upload')renderUploadKids();
   if(to==='fastsnap'){renderFsnapKids();fsnapReset();}
   if(to==='multisplit'){renderSplitKids();splitReset();}
 }
@@ -2534,15 +2412,12 @@ function renderGallery(){
       <input aria-label="Search artworks" class="gallery-search-inp" id="gallerySearchInp" placeholder="Search artworks…" value="${gallerySearch}">
       <button aria-label="Clear search" class="gallery-search-clear${gallerySearch?' visible':''}" id="gallerySearchClear">✕</button>
     </div>
-    <button aria-label="Change sort order" class="gallery-sort-btn${gallerySort!=='newest'?' active':''}" id="gallerySortBtn" title="Sort">
-      <svg viewBox="0 0 24 24"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
-    </button>
   `;
   body.appendChild(searchRow);
 
   // Sort pills
   const pillRow=document.createElement('div');pillRow.className='gallery-filter-pills';
-  const sorts=[['newest','Newest'],['oldest','Oldest'],['alpha','A–Z'],['favs','⭐ Favorites']];
+  const sorts=[['newest','Newest'],['oldest','Oldest'],['alpha','A–Z'],['favs','❤️ Favorites']];
   sorts.forEach(([val,label])=>{
     const p=document.createElement('button');p.className='filter-pill'+(gallerySort===val?' active':'');
     p.textContent=label;
@@ -2554,14 +2429,8 @@ function renderGallery(){
   // Search events
   const sinp=searchRow.querySelector('#gallerySearchInp');
   const sclr=searchRow.querySelector('#gallerySearchClear');
-  sinp.addEventListener('input',()=>{gallerySearch=sinp.value;sclr.classList.toggle('visible',!!gallerySearch);carouselIdx=0;renderGallery();});
+  sinp.addEventListener('input',()=>{gallerySearch=sinp.value;sclr.classList.toggle('visible',!!gallerySearch);carouselIdx=0;const at=sinp.selectionStart;renderGallery();const next=document.getElementById('gallerySearchInp');next.focus();next.setSelectionRange(at,at);});
   sclr.addEventListener('click',()=>{gallerySearch='';renderGallery();});
-  searchRow.querySelector('#gallerySortBtn').addEventListener('click',()=>{
-    const order=['newest','oldest','alpha','favs'];
-    gallerySort=order[(order.indexOf(gallerySort)+1)%order.length];
-    renderGallery();
-  });
-
   // Build filtered + searched + sorted arts array
   let arts=filteredArts();
   if(gallerySearch){
@@ -2585,14 +2454,8 @@ function renderGallery(){
     const es=document.createElement('div');es.className=isSearch?'search-empty':'empty-state';
     es.innerHTML=isSearch
       ?`<div class="search-empty-ico">🔍</div><div class="search-empty-t">No results for "${gallerySearch}"</div><div class="search-empty-d">Try a different title or story word.</div>`
-      :`<div class="empty-ico">🎨</div><div class="empty-t">No artwork yet</div><div class="empty-d">Add a piece one at a time, or clear a whole box with Box Clearer Mode.</div><button class="btn btn-accent" onclick="startAddArtwork()" style="margin-top:8px">＋ Add Artwork</button>`;
+      :`<div class="empty-ico">🎨</div><div class="empty-t">No artwork yet</div><div class="empty-d">Add one piece, or photograph a whole stack from Add Art.</div><button class="btn btn-accent" onclick="startAddArtwork()" style="margin-top:8px">＋ Add Artwork</button>`;
     body.appendChild(es);
-    if(!isSearch){
-      const us=document.createElement('div');us.className='upload-strip';
-      us.innerHTML=`<div class="us-ico">📸</div><div><div class="us-t">Box Clearer Mode</div><div class="us-s">Snap · Crop · Save · Repeat</div></div><div class="us-arr"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>`;
-      us.addEventListener('click',()=>navigate('upload'));
-      body.appendChild(us);
-    }
     return;
   }
 
@@ -2621,14 +2484,14 @@ function renderGallery(){
   body.querySelector('.art-card.center')?.addEventListener('click',()=>{
     studioArtList=arts;studioIdx=carouselIdx;navigate('studio');
   });
-  body.querySelector('.art-fav-btn')?.addEventListener('click',(e)=>{
+  body.querySelector('.art-fav-btn')?.addEventListener('click',e=>{
     e.stopPropagation();
-    // Open favorites exhibit
-    const favs = filteredArts().filter(a=>a.fav);
-    if(favs.length===0){toast('info','No Favorites Yet','Tap ♡ on artwork in Studio to save favorites.',2800);return;}
-    studioArtList=favs;studioIdx=0;
-    navigate('studio');
-    toast('success','Favorites Exhibit','Showing '+favs.length+' favorite'+(favs.length!==1?'s':'')+(curKidFilter!=='all'?' for '+kidById(curKidFilter)?.name:'')+' ⭐',2500);
+    cur.fav=!cur.fav;
+    if(gallerySort==='favs'){
+      const list=filteredArts();carouselIdx=Math.max(0,list.filter(a=>a.fav).concat(list.filter(a=>!a.fav)).indexOf(cur));
+    }
+    save();renderGallery();
+    toast(cur.fav?'success':'info',cur.fav?'Favorited!':'Unfavorited',cur.title,1800);
   });
   body.querySelector('.art-share-btn')?.addEventListener('click',(e)=>{
     e.stopPropagation();openPrintModal(cur);
@@ -2642,17 +2505,6 @@ function renderGallery(){
     if(Math.abs(dx)>44){carouselIdx=dx<0?(carouselIdx+1)%n:(carouselIdx-1+n)%n;renderGallery();}
   });
 
-  // Stats
-  const statsDiv=document.createElement('div');statsDiv.className='stats-row';statsDiv.id='statsRow';
-  body.appendChild(statsDiv);
-  updateStats(body,arts);
-
-  // Upload strip
-  const us=document.createElement('div');us.className='upload-strip';
-  us.innerHTML=`<div class="us-ico">📸</div><div><div class="us-t">Box Clearer Mode</div><div class="us-s">Snap · Crop · Save · Repeat</div></div><div class="us-arr"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>`;
-  us.addEventListener('click',()=>navigate('upload'));
-  body.appendChild(us);
-
   // Timeline
   const allTimeline=[...arts].sort((a,b)=>new Date(b.date)-new Date(a.date));
   const showCount=timelineExpanded?allTimeline.length:4;
@@ -2663,7 +2515,7 @@ function renderGallery(){
   const tg=document.createElement('div');tg.className='tgrid';
   timelineArts.forEach(a=>{
     const k=kidById(a.kidId);
-    const g=gradeAt(k?.schoolStart,a.date);
+    const g=gradeAt(k,a.date);
     const gc=gradClass(g);
     const d=document.createElement('div');d.className='titem';
     const thumbSrc=a.imageData||'';
@@ -2688,7 +2540,7 @@ function buildArtCard(art,pos,isCenter){
   return`<div class="art-card ${pos}">
     <div class="art-thumb ${art.fill||'g1'}">
       ${art.imageData?`<img class="art-thumb-img" alt="${String(art.title||'Artwork').replace(/"/g,'&quot;')}" src="${art.imageData}">`:`<span class="art-thumb-emoji">${art.emoji||'🎨'}</span>`}
-      ${isCenter?`<button aria-label="Show favorites" class="art-fav-btn" title="Favorites Exhibit">⭐</button><button aria-label="Share or print" class="art-share-btn" title="Share"><svg viewBox="0 0 24 24"><path d="M4 12v8a2 2 0 002 2h12a2 2 0 002-2v-8M16 6l-4-4-4 4M12 2v13"/></svg></button>`:''}
+      ${isCenter?`<button aria-label="Favorite" aria-pressed="${!!art.fav}" class="art-fav-btn" title="Favorite">${art.fav?'❤️':'🤍'}</button><button aria-label="Share or print" class="art-share-btn" title="Share"><svg viewBox="0 0 24 24"><path d="M4 12v8a2 2 0 002 2h12a2 2 0 002-2v-8M16 6l-4-4-4 4M12 2v13"/></svg></button>`:''}
     </div>
     <div class="art-plaque">
       <div class="art-ptitle">${art.title}</div>
@@ -2699,19 +2551,9 @@ function buildArtCard(art,pos,isCenter){
 function artMeta(a){
   const k=kidById(a.kidId);
   const age=ageAt(k?.bday,a.date);
-  const grade=gradeAt(k?.schoolStart,a.date);
+  const grade=gradeAt(k,a.date);
   return`<div class="art-pmeta"><span class="pill pill-age">${age}</span><span class="pill pill-grade">${grade}</span><span class="pill pill-date">${fmt(a.date)}</span></div>`;
 }
-function updateStats(body,arts){
-  const row=body.querySelector('#statsRow');
-  if(!row)return;
-  row.innerHTML=`
-    <div class="stat-c"><div class="stat-n" style="color:var(--coral)">${arts.length}</div><div style="font-size:10px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.5px">Artworks</div></div>
-    <div class="stat-c"><div class="stat-n" style="color:var(--accent)">${arts.filter(a=>a.fav).length}</div><div style="font-size:10px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.5px">Favorites</div></div>
-    <div class="stat-c"><div class="stat-n" style="color:var(--sky)">${DB.kids.length}</div><div style="font-size:10px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.5px">Kids</div></div>
-  `;
-}
-
 /* ══ KIDS SCREEN ══ */
 function renderKids(){
   const body=document.getElementById('kidsBody');
@@ -2744,7 +2586,11 @@ function openKidForm(kid){
   document.getElementById('kfEditId').value=kid?kid.id:'';
   document.getElementById('kfName').value=kid?kid.name:'';
   document.getElementById('kfBday').value=kid?kid.bday:'';
-  document.getElementById('kfSchool').value=kid?kid.schoolStart||'':'';
+  const gi=gradeIndex(kid,today());
+  const gs=document.getElementById('kfGrade');
+  gs.innerHTML='<option value="">— pick a grade —</option>'+GRADES.map((g,i)=>`<option value="${i}">${g}</option>`).join('');
+  gs.value=gi===null?'':String(Math.max(0,Math.min(gi,GRADES.length-1)));
+  gs.dataset.initial=gs.value;
   document.getElementById('kidFormTitle').textContent=kid?'Edit Child':'Add Child';
   document.getElementById('kidFormIco').textContent=kid?kid.emoji:'👧';
   document.getElementById('kfDeleteWrap').style.display=kid?'block':'none';
@@ -2770,16 +2616,35 @@ function saveKid(){
   if(!name){toast('error','Name required','Please enter the child\'s name.',2500);return;}
   const colors=selectedAvColor.split(',');
   const id=document.getElementById('kfEditId').value;
-  if(id){
-    const k=DB.kids.find(k=>k.id===id);
-    if(k){Object.assign(k,{name,emoji:selectedEmoji,color:colors[0],colorText:colors[1]||'#fff',bday:document.getElementById('kfBday').value,schoolStart:document.getElementById('kfSchool').value,isSample:false});}
-    toast('success','Profile Updated',name+"'s profile has been saved.",2200);
-  } else {
-    DB.kids.push({id:uid(),name,emoji:selectedEmoji,color:colors[0],colorText:colors[1]||'#fff',bday:document.getElementById('kfBday').value,schoolStart:document.getElementById('kfSchool').value,isSample:false});
-    toast('art','Child Added',name+' is ready for their gallery! 🎨',2500);
+  const fields={name,emoji:selectedEmoji,color:colors[0],colorText:colors[1]||'#fff',bday:document.getElementById('kfBday').value,isSample:false};
+  let k=id?DB.kids.find(k=>k.id===id):null;
+  if(id&&!k){toast('error','Couldn\'t find that profile','Close this and open it again.',3000);return;}
+  if(k)Object.assign(k,fields);
+  else{k={id:uid(),...fields};DB.kids.push(k);}
+  // Only rewrite the grade if the parent changed it
+  const gs=document.getElementById('kfGrade');
+  if(gs.value!==gs.dataset.initial){
+    delete k.schoolStart;
+    if(gs.value===''){delete k.gradeIdx;delete k.gradeYear;}
+    else{k.gradeIdx=Number(gs.value);k.gradeYear=schoolYear(today());}
   }
-  haptic(6);save();closeKidForm();renderKids();renderGallery();
+  const fixed=repairOrphans();
+  if(id)toast('success','Profile Updated',name+"'s profile has been saved.",2200);
+  else toast('art','Child Added',name+' is ready for their gallery! 🎨',2500);
+  if(fixed)toast('success','Artwork reconnected',fixed+' piece'+(fixed!==1?'s':'')+' linked to '+DB.kids[0].name+'.',3500);
+  haptic(6);save();closeKidForm();renderKids();refreshArtViews();
   if(_artAfterKid&&!id){_artAfterKid=false;setTimeout(()=>openArtForm(null),250);}
+}
+// Artwork whose child profile no longer exists. With a single child there is only one possible owner.
+function repairOrphans(){
+  if(DB.kids.length!==1)return 0;
+  const lost=DB.arts.filter(a=>!kidById(a.kidId));
+  lost.forEach(a=>{a.kidId=DB.kids[0].id;a.isSample=false;});
+  return lost.length;
+}
+function refreshArtViews(){
+  renderGallery();
+  if(curScreen==='studio')renderStudio();
 }
 function deleteKid(id){
   showConfirm('🗑️','Delete this child?','This will also delete ALL their artwork. This cannot be undone.',()=>{
@@ -2810,9 +2675,14 @@ function selectAvColor(el){
 
 /* ══ STUDIO SCREEN ══ */
 function renderStudio(){
+  studioArtList=studioArtList.map(a=>DB.arts.find(x=>x.id===a.id)).filter(Boolean);
   if(studioArtList.length===0){studioArtList=filteredArts();}
   if(studioArtList.length===0){
     document.getElementById('plaqueTitle').textContent='No artwork yet';
+    document.getElementById('museumArt').innerHTML='<span style="font-size:100px">🎨</span>';
+    document.getElementById('plaqueBadges').innerHTML='';
+    document.getElementById('plaqueNotes').textContent='';
+    document.getElementById('plaqueEditBtn').style.display='none';
     document.getElementById('studioCounter').textContent='0 of 0';
     return;
   }
@@ -2827,19 +2697,17 @@ function renderStudio(){
   }
   document.getElementById('plaqueTitle').textContent=art.title;
   const age=ageAt(k?.bday,art.date);
-  const grade=gradeAt(k?.schoolStart,art.date);
-  document.getElementById('plaqueBadges').innerHTML=`
-    <span class="plaque-badge pb-age">${k?k.name:'?' } · ${age}</span>
-    <span class="plaque-badge pb-grade">${grade}</span>
+  const grade=gradeAt(k,art.date);
+  document.getElementById('plaqueBadges').innerHTML=(k?`
+    <span class="plaque-badge pb-age">${k.name} · ${age}</span>
+    <span class="plaque-badge pb-grade">${grade}</span>`:`
+    <button class="plaque-badge pb-age" style="cursor:pointer;font-family:inherit" onclick="studioEditCurrent()">Tap to pick a child</button>`)+`
     <span class="plaque-badge pb-date">${fmt(art.date)}</span>
   `;
   document.getElementById('plaqueNotes').textContent=art.notes||'';
   document.getElementById('studioCounter').textContent=`${studioIdx+1} of ${studioArtList.length}`;
   document.getElementById('studioFav').textContent=art.fav?'❤️':'🤍';
-  // Unlock mode overlays
-  const unlocked=DB.settings.unlockEdit;
-  document.getElementById('studioEditOverlay').classList.toggle('visible',!!unlocked);
-  document.getElementById('plaqueEditBtn').classList.toggle('visible',!!unlocked);
+  document.getElementById('plaqueEditBtn').style.display='flex';
 }
 function studioEditCurrent(){
   const art=studioArtList[studioIdx];
@@ -2885,7 +2753,7 @@ document.getElementById('studioStage').addEventListener('touchend',e=>{
 function openArtForm(art){
   document.getElementById('artFormTitle').textContent=art?'Edit Artwork':'Add Artwork';
   document.getElementById('afTitle').value=art?art.title:'';
-  document.getElementById('afDate').value=art?art.date:new Date().toISOString().split('T')[0];
+  document.getElementById('afDate').value=art?art.date:today();
   document.getElementById('afNotes').value=art?art.notes:'';
   document.getElementById('afEditId').value=art?art.id:'';
   artImgData=art?art.imageData:null;
@@ -2894,7 +2762,7 @@ function openArtForm(art){
   refreshArtFormPreview();
   // Populate kid select
   const sel=document.getElementById('afKid');
-  sel.innerHTML=DB.kids.map(k=>`<option value="${k.id}" ${art&&art.kidId===k.id?'selected':''}>${k.emoji} ${k.name}</option>`).join('');
+  sel.innerHTML=(art&&!kidById(art.kidId)?'<option value="" selected>— pick a child —</option>':'')+DB.kids.map(k=>`<option value="${k.id}" ${art&&art.kidId===k.id?'selected':''}>${k.emoji} ${k.name}</option>`).join('');
   document.getElementById('artFormOverlay').classList.add('open');
 }
 function previewArtImg(input){
@@ -2953,55 +2821,10 @@ function saveArtwork(){
   }
   save();
   document.getElementById('artFormOverlay').classList.remove('open');
-  renderGallery();
+  refreshArtViews();
 }
 
 /* ══ UPLOAD SCREEN ══ */
-function renderUploadKids(){
-  const sel=document.getElementById('uploadKidSel');
-  sel.innerHTML='<option value="">— select child —</option>'+DB.kids.map(k=>`<option value="${k.id}">${k.emoji} ${k.name}</option>`).join('');
-  document.getElementById('uploadDate').value=new Date().toISOString().split('T')[0];
-  uploadSavedCount=0;
-  document.getElementById('usbCount').textContent='0';
-  document.getElementById('uploadSessionBar').style.display='none';
-  document.getElementById('uploadQueue').innerHTML='';
-}
-function updateSessionBar(){
-  const kid=DB.kids.find(k=>k.id===document.getElementById('uploadKidSel').value);
-  const date=document.getElementById('uploadDate').value;
-  if(kid&&date){
-    document.getElementById('uploadSessionBar').style.display='flex';
-    document.getElementById('usbKid').textContent=kid.emoji+' '+kid.name;
-    document.getElementById('usbDate').textContent=new Date(date+'T00:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'});
-    document.getElementById('usbCount').textContent=uploadSavedCount;
-  }
-}
-document.getElementById('uploadKidSel').addEventListener('change',updateSessionBar);
-document.getElementById('uploadDate').addEventListener('change',updateSessionBar);
-document.getElementById('fileInput').addEventListener('change',async function(){
-  const kid=DB.kids.find(k=>k.id===document.getElementById('uploadKidSel').value);
-  const date=document.getElementById('uploadDate').value;
-  if(!kid){toast('warning','Select a child first','',2500);this.value='';return;}
-  if(!date){toast('warning','Set a date first','',2500);this.value='';return;}
-  const files=Array.from(this.files);
-  for(const file of files){
-    const raw=await fileToDataURL(file);
-    const imgData=await autoCropImage(raw);
-    const artId=uid();
-    const fills=['g1','g2','g3','g4','g5','g6','g7','g8'];
-    const tempTitle=kid.name+'_Artwork_'+(uploadSavedCount+1);
-    DB.arts.push({id:artId,kidId:kid.id,title:tempTitle,date,notes:'',emoji:'🎨',fill:fills[DB.arts.length%fills.length],fav:false,imageData:imgData,isSample:false,isTemp:true});
-    uploadSavedCount++;
-    addToQueue(artId,imgData,tempTitle,date);
-  }
-  save();
-  document.getElementById('usbCount').textContent=uploadSavedCount;
-  document.getElementById('uploadSessionBar').style.display='flex';
-  document.getElementById('usbKid').textContent=kid.emoji+' '+kid.name;
-  document.getElementById('usbDate').textContent=new Date(date+'T00:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'});
-  toast('save',`${files.length} artwork${files.length>1?'s':''} saved!`,'Tap the title to rename.',2800);
-  this.value='';
-});
 function fileToDataURL(file){
   return new Promise(res=>{const r=new FileReader();r.onload=e=>res(e.target.result);r.readAsDataURL(file);});
 }
@@ -3149,45 +2972,11 @@ function autoCropImage(dataURL){
     img.src=dataURL;
   });
 }
-function addToQueue(artId,imgData,title,date){
-  const q=document.getElementById('uploadQueue');
-  const item=document.createElement('div');item.className='uq-item';item.id='uq-'+artId;
-  const isTemp=title.match(/_Artwork_\d+$/);
-  item.innerHTML=`
-    <div class="uq-thumb"><img src="${imgData}" alt="${title}"></div>
-    <div class="uq-info">
-      <div class="uq-name${isTemp?' uq-name-temp':''}" contenteditable="true"
-        data-placeholder="${isTemp?'Tap to rename…':''}"
-        onblur="renameQueueArt('${artId}',this.textContent)">${title}</div>
-      <div class="uq-saved">✓ Auto-cropped &amp; saved</div>
-    </div>
-    <button aria-label="Remove photo" class="uq-del" title="Remove" onclick="removeQueueArt('${artId}')">✕</button>
-  `;
-  q.prepend(item);
-}
-function renameQueueArt(id,name){
-  const a=DB.arts.find(a=>a.id===id);
-  if(a){a.title=name.trim()||a.title;save();}
-}
-function removeQueueArt(id){
-  deleteImage(id);
-  DB.arts=DB.arts.filter(a=>a.id!==id);
-  document.getElementById('uq-'+id)?.remove();
-  uploadSavedCount=Math.max(0,uploadSavedCount-1);
-  document.getElementById('usbCount').textContent=uploadSavedCount;
-  save();
-}
-// Drop zone drag
-const drop=document.getElementById('uploadDrop');
-drop.addEventListener('dragover',e=>{e.preventDefault();drop.classList.add('drag');});
-drop.addEventListener('dragleave',()=>drop.classList.remove('drag'));
-drop.addEventListener('drop',e=>{e.preventDefault();drop.classList.remove('drag');document.getElementById('fileInput').files=e.dataTransfer.files;document.getElementById('fileInput').dispatchEvent(new Event('change'));});
-
 /* ══ PRINT / SHARE ══ */
 function openPrintModal(art){
   const k=kidById(art.kidId);
   const age=ageAt(k?.bday,art.date);
-  const grade=gradeAt(k?.schoolStart,art.date);
+  const grade=gradeAt(k,art.date);
   const kidLabel=k?k.name+' · ':'';
 
   /* ── Preview card (on-screen) ── */
@@ -3241,7 +3030,7 @@ async function shareArtCard(artId){
 async function renderArtCardBlob(art){
   const k=DB.kids.find(a=>a.id===art.kidId);
   const age=ageAt(k?.bday,art.date);
-  const grade=gradeAt(k?.schoolStart,art.date);
+  const grade=gradeAt(k,art.date);
   const kidLabel=k?k.name+' · ':'';
   const W=1080,MAT=44,MAT_BORDER=3,PLAQUE_PAD=44,TITLE_SIZE=56,BADGE_SIZE=24,NOTES_SIZE=28,WM_SIZE=22;
   let artImg=null,imgW=0,imgH=0;
@@ -3372,9 +3161,24 @@ function backupGallery(){
   const blob=new Blob([json],{type:'application/json'});
   const url=URL.createObjectURL(blob);
   const a=document.createElement('a');
-  a.href=url;a.download=`CanvasKeep-Backup-${new Date().toISOString().split('T')[0]}.json`;
+  a.href=url;a.download=`CanvasKeep-Backup-${today()}.json`;
   a.click();setTimeout(()=>URL.revokeObjectURL(url),4000);
   toast('save','Backup saved',mb+' MB — check your Downloads or Files app and keep it somewhere safe.',4500);
+}
+function mergeBackup(data,done){
+  if(!data||!data.kids||!data.arts)throw new Error('Invalid format');
+  const nk=data.kids.length,na=data.arts.length;
+  const kids=`${nk} ${nk===1?'child':'children'}`,arts=`${na} artwork${na===1?'':'s'}`;
+  showConfirm('📂','Restore this backup?',`It holds ${kids} and ${arts}. Anything missing here is added. Nothing you have now is removed.`,()=>{
+    const existKids=new Set(DB.kids.map(k=>k.id));
+    const existArts=new Set(DB.arts.map(a=>a.id));
+    data.kids.forEach(k=>{if(!existKids.has(k.id))DB.kids.push(k);});
+    data.arts.forEach(a=>{if(!existArts.has(a.id))DB.arts.push(a);});
+    repairOrphans();save();renderGallery();renderKids();
+    if(curScreen==='intro'){setOnboarded();navigate('gallery');}
+    if(done)done();
+    toast('success','Gallery restored!','Welcome back.',3500);
+  });
 }
 function restoreBackup(input){
   if(!input.files[0])return;
@@ -3382,18 +3186,7 @@ function restoreBackup(input){
   r.onload=e=>{
     try{
       const data=JSON.parse(e.target.result);
-      if(!data.kids||!data.arts)throw new Error('Invalid format');
-      const nk=data.kids.length,na=data.arts.length;
-      showConfirm('📂','Restore this backup?',`This adds ${nk} ${nk===1?'child':'children'} and ${na} artwork${na===1?'':'s'} to your gallery. Nothing you have now will be removed.`,()=>{
-        // Merge: skip anything already here
-        const existKids=new Set(DB.kids.map(k=>k.id));
-        const existArts=new Set(DB.arts.map(a=>a.id));
-        data.kids.forEach(k=>{if(!existKids.has(k.id))DB.kids.push(k);});
-        data.arts.forEach(a=>{if(!existArts.has(a.id))DB.arts.push(a);});
-        save();renderGallery();renderKids();
-        if(curScreen==='intro'){setOnboarded();navigate('gallery');}
-        toast('success','Gallery restored!',`Welcome back — ${nk} ${nk===1?'child':'children'} and ${na} artwork${na===1?'':'s'} added.`,3500);
-      });
+      mergeBackup(data);
     }catch{toast('error','That file didn\'t work','Please pick the backup file you saved with "Back Up My Gallery".',3500);}
   };
   r.readAsText(input.files[0]);
@@ -3403,11 +3196,6 @@ function restoreBackup(input){
 function openSettings(){
   // Drive UI
   updateDriveSettingsUI();
-  // Show Drive section if enabled
-  const ds=document.getElementById('driveSettingsSection');
-  if(ds) ds.style.display=DB.settings.driveEnabled?'block':'none';
-  const cb=document.getElementById('settingsDriveConnectBtn');
-  if(cb) cb.style.display=DB.settings.driveEnabled?'none':'flex';
   // Storage estimate
   if(navigator.storage&&navigator.storage.estimate){
     navigator.storage.estimate().then(({usage,quota})=>{
@@ -3434,22 +3222,13 @@ document.getElementById('accentSel').addEventListener('change',function(){
   document.getElementById('themeColorMeta').content=colors[this.value];
   save();toast('art','Color Updated','',1800);
 });
-document.getElementById('unlockToggle').addEventListener('change',function(){
-  DB.settings.unlockEdit=this.checked;
-  save();
-  document.getElementById('unlockModeInfo').style.display=this.checked?'block':'none';
-  if(curScreen==='studio')renderStudio();
-  toast(this.checked?'info':'success',
-    this.checked?'Edit Mode Unlocked 🔓':'Edit Mode Locked 🔒',
-    this.checked?'Tap artwork in the Studio to edit notes or retake.':'Studio is back to display-only.',
-    2800);
-});
 function confirmClearSamples(){
   if(!DB.kids.some(k=>k.isSample)&&!DB.arts.some(a=>a.isSample)){toast('info','No sample artwork','There\'s nothing to remove.',2200);return;}
-  showConfirm('🧹','Remove sample artwork?','The example child and artwork will be removed. Anything you added yourself is safe.',()=>{
+  showConfirm('🧹','Remove sample artwork?','The example artwork will be removed. Anything you added yourself is safe, along with the child it belongs to.',()=>{
     const gone=DB.arts.filter(a=>a.isSample);
-    DB.kids=DB.kids.filter(k=>!k.isSample);
     DB.arts=DB.arts.filter(a=>!a.isSample);
+    DB.kids.forEach(k=>{if(k.isSample&&artsForKid(k.id).length)k.isSample=false;});
+    DB.kids=DB.kids.filter(k=>!k.isSample);
     gone.forEach(a=>{try{deleteImage(a.id);}catch(_){}});
     if(!DB.kids.find(k=>k.id===curKidFilter))curKidFilter='all';
     save();renderGallery();renderKids();
@@ -3598,7 +3377,8 @@ async function fsnapConfirm(){
   const fills=['g1','g2','g3','g4','g5','g6','g7','g8'];
   // Derive approximate date from year (use Sept 1 of start year)
   const year=document.getElementById('fsnapYearSel').value;
-  const baseDate=year?year.split('-')[0]+'-09-01':new Date().toISOString().split('T')[0];
+  const sept=year.split('-')[0]+'-09-01';
+  const baseDate=year&&sept<=today()?sept:today();
   fsnapItems.forEach(item=>{
     DB.arts.push({
       id:item.id,kidId:kid.id,title:item.title,
@@ -3632,8 +3412,11 @@ document.getElementById('fsnapBack').addEventListener('click',()=>navigate('uplo
 
 // Populate kid select in fastsnap
 function renderFsnapKids(){
+  const ys=document.getElementById('fsnapYearSel'),now=schoolYear(today());
+  ys.innerHTML='<option value="">Today</option>'+Array.from({length:13},(_,i)=>now-i).map(y=>`<option value="${y}-${y+1}">${y}–${y+1}</option>`).join('');
   const sel=document.getElementById('fsnapKidSel');
   sel.innerHTML='<option value="">— select child —</option>'+DB.kids.map(k=>`<option value="${k.id}">${k.emoji} ${k.name}</option>`).join('');
+  if(DB.kids.length===1)sel.value=DB.kids[0].id;
 }
 
 // Drop zone drag for fastsnap
@@ -4211,7 +3994,7 @@ async function splitSaveAll(){
   const kid=DB.kids.find(k=>k.id===document.getElementById('splitKidSel').value);
   if(!kid){toast('warning','Select a child first','',2500);return;}
   if(splitCropDataURLs.length===0){toast('warning','No regions to save','Draw some split lines first.',2500);return;}
-  const date=document.getElementById('splitDate').value||new Date().toISOString().split('T')[0];
+  const date=document.getElementById('splitDate').value||today();
   const fills=['g1','g2','g3','g4','g5','g6','g7','g8'];
   splitCropDataURLs.forEach((url,i)=>{
     DB.arts.push({
@@ -4231,7 +4014,8 @@ async function splitSaveAll(){
 function renderSplitKids(){
   const sel=document.getElementById('splitKidSel');
   sel.innerHTML='<option value="">— select child —</option>'+DB.kids.map(k=>`<option value="${k.id}">${k.emoji} ${k.name}</option>`).join('');
-  document.getElementById('splitDate').value=new Date().toISOString().split('T')[0];
+  if(DB.kids.length===1)sel.value=DB.kids[0].id;
+  document.getElementById('splitDate').value=today();
 }
 
 
@@ -4628,7 +4412,7 @@ function ssRender(){
   // Plaque
   document.getElementById('ssTitle').textContent=art.title;
   const meta=document.getElementById('ssMeta');
-  const age=ageAt(k?.bday,art.date),grade=gradeAt(k?.schoolStart,art.date);
+  const age=ageAt(k?.bday,art.date),grade=gradeAt(k,art.date);
   meta.innerHTML=`
     ${k?`<span class="ss-badge age">${k.name}</span>`:''}
     <span class="ss-badge age">${age}</span>
@@ -4781,7 +4565,7 @@ async function generateYearbookPDF(arts){
     const art=arts[i];
     if(i>0)pdf.addPage();
     const k=DB.kids.find(k=>k.id===art.kidId);
-    const age=ageAt(k?.bday,art.date),grade=gradeAt(k?.schoolStart,art.date);
+    const age=ageAt(k?.bday,art.date),grade=gradeAt(k,art.date);
 
     // Cream mat background
     pdf.setFillColor(250,248,244);
@@ -4977,59 +4761,66 @@ function loadGIS(){
   });
 }
 
-async function signInWithGoogle(){
+async function signInWithGoogle(next){
   try{
     await loadGIS();
-    // Use token client for Drive API access
     const tokenClient=google.accounts.oauth2.initTokenClient({
       client_id:GAPI_CLIENT_ID,
       scope:GAPI_SCOPE,
-      callback:(resp)=>{
+      callback:async resp=>{
         if(resp.error){toast('error','Google sign-in failed',resp.error,3000);return;}
         _driveToken=resp.access_token;
-        // Get user info
-        fetch('https://www.googleapis.com/oauth2/v3/userinfo',{
-          headers:{Authorization:'Bearer '+_driveToken}
-        }).then(r=>r.json()).then(info=>{
+        try{
+          const info=await driveFetch('https://www.googleapis.com/oauth2/v3/userinfo').then(r=>r.json());
           _driveUser=info;
-          DB.settings.driveEnabled=true;
           DB.settings.driveUser={name:info.name,email:info.email,picture:info.picture};
-          save();
-          updateDriveSettingsUI();
-          driveBackupNow();
-          toast('success','Connected to Google Drive','Your artwork will be backed up automatically.',3000);
-        });
+        }catch(_){DB.settings.driveUser=DB.settings.driveUser||{name:'Google Drive'};}
+        DB.settings.driveEnabled=true;
+        await save();updateDriveSettingsUI();
+        if(next){next();return;}
+        // First connect: never overwrite an existing backup without being asked
+        try{
+          if(await findDriveBackup())toast('info','Backup found on Google Drive','Open Settings and tap Restore From Drive to bring it back.',5000);
+          else if(DB.arts.length)driveBackupNow();
+          else toast('success','Connected to Google Drive','Add some art, then tap Back Up to Drive.',3500);
+        }catch(e){toast('error','Couldn\'t check Google Drive',e.message,3500);}
       }
     });
-    tokenClient.requestAccessToken({prompt:'consent'});
+    tokenClient.requestAccessToken({prompt:_driveUser||DB.settings.driveUser?'':'consent'});
   }catch(e){
     toast('error','Could not load Google sign-in','Check your connection and try again.',3000);
   }
 }
+async function driveFetch(url,opts={}){
+  const r=await fetch(url,{...opts,headers:{Authorization:'Bearer '+_driveToken}});
+  if(r.status===401)_driveToken=null;
+  if(!r.ok)throw new Error(r.status===401?'Sign-in expired. Please try again.':'Google Drive error '+r.status);
+  return r;
+}
+async function findDriveBackup(){
+  const q=encodeURIComponent(`name='${DRIVE_FILE_NAME}' and trashed=false`);
+  const res=await driveFetch(`https://www.googleapis.com/drive/v3/files?q=${q}&orderBy=modifiedTime desc&fields=files(id,modifiedTime)`).then(r=>r.json());
+  return res.files?.[0]||null;
+}
 
 function signOutGoogle(){
   _driveToken=null;_driveFileId=null;_driveUser=null;
-  DB.settings.driveEnabled=false;delete DB.settings.driveUser;
+  DB.settings.driveEnabled=false;delete DB.settings.driveUser;delete DB.settings.driveLastSync;delete DB.settings.driveFileId;
   save();updateDriveSettingsUI();
   toast('info','Signed out of Google Drive','Data stays on your device.',2500);
 }
 
 function updateDriveSettingsUI(){
-  const section=document.getElementById('driveSettingsSection');
-  const u=DB.settings.driveUser;
-  if(!section)return;
-  section.style.display=DB.settings.driveEnabled?'block':'none';
-  if(u){
-    document.getElementById('driveUserName').textContent=u.name||u.email||'Google User';
-    document.getElementById('driveSyncStatus').textContent=
-      DB.settings.driveLastSync?'Last backup: '+new Date(DB.settings.driveLastSync).toLocaleString():'Never backed up';
-    const ph=document.getElementById('driveAvatarPh');
-    if(u.picture){
-      ph.outerHTML=`<img class="drive-avatar" id="driveAvatarPh" src="${u.picture}" alt="">`;
-    } else {
-      ph.textContent=(u.name||'?')[0].toUpperCase();
-    }
-  }
+  const on=!!DB.settings.driveEnabled,u=DB.settings.driveUser;
+  document.getElementById('driveConnected').style.display=on?'block':'none';
+  document.getElementById('settingsDriveConnectBtn').style.display=on?'none':'flex';
+  if(!on||!u)return;
+  document.getElementById('driveUserName').textContent=u.name||u.email||'Google User';
+  document.getElementById('driveSyncStatus').textContent=
+    DB.settings.driveLastSync?'Last backup: '+new Date(DB.settings.driveLastSync).toLocaleString():'Not backed up from this phone yet';
+  const ph=document.getElementById('driveAvatarPh');
+  if(u.picture)ph.outerHTML=`<img class="drive-avatar" id="driveAvatarPh" src="${u.picture}" alt="">`;
+  else ph.textContent=(u.name||'?')[0].toUpperCase();
 }
 
 async function compressJSON(obj){
@@ -5051,83 +4842,56 @@ async function decompressBlob(blob){
   )));
 }
 
-async function driveBackupNow(){
-  if(!_driveToken){
-    // Try silent token refresh
-    toast('warning','Not signed in to Google Drive','Sign in from Settings to back up.',3000);
-    return;
-  }
+async function driveBackupNow(confirmed){
+  if(!DB.arts.length){toast('info','Nothing to back up yet','Add some artwork first.',3000);return;}
+  if(!_driveToken){signInWithGoogle(()=>driveBackupNow());return;}
+  const status=document.getElementById('driveSyncStatus');
   try{
-    document.getElementById('driveSyncStatus').textContent='Backing up…';
+    status.textContent='Backing up…';
+    const found=await findDriveBackup();
+    if(found&&!DB.settings.driveLastSync&&confirmed!==true){
+      updateDriveSettingsUI();
+      showConfirm('☁️','Replace your Drive backup?','Google Drive already has a backup from '+new Date(found.modifiedTime).toLocaleDateString()+'. If you want that art on this phone, cancel and tap Restore From Drive first.',()=>driveBackupNow(true));
+      return;
+    }
     const data=metaSnapshot();
-    // Include images in backup blob (they're already in memory)
     data.arts=DB.arts.map(a=>({...a}));
     const blob=await compressJSON(data);
-
-    // Find or create the backup file
-    if(!_driveFileId){
-      const search=await fetch(
-        `https://www.googleapis.com/drive/v3/files?q=name='${DRIVE_FILE_NAME}'+and+trashed=false&fields=files(id,name)`,
-        {headers:{Authorization:'Bearer '+_driveToken}}
-      ).then(r=>r.json());
-      _driveFileId=search.files?.[0]?.id||null;
-    }
-
-    const meta=new Blob([JSON.stringify({name:DRIVE_FILE_NAME,mimeType:'application/gzip'})],{type:'application/json'});
     const form=new FormData();
-    form.append('metadata',meta);form.append('file',blob);
-
-    const url=_driveFileId
-      ?`https://www.googleapis.com/upload/drive/v3/files/${_driveFileId}?uploadType=multipart`
+    form.append('metadata',new Blob([JSON.stringify({name:DRIVE_FILE_NAME,mimeType:'application/gzip'})],{type:'application/json'}));
+    form.append('file',blob);
+    const url=found
+      ?`https://www.googleapis.com/upload/drive/v3/files/${found.id}?uploadType=multipart`
       :`https://www.googleapis.com/upload/drive/v3/files?uploadType=multipart`;
-    const method=_driveFileId?'PATCH':'POST';
-
-    const resp=await fetch(url,{method,headers:{Authorization:'Bearer '+_driveToken},body:form}).then(r=>r.json());
-    if(resp.id){
-      _driveFileId=resp.id;
-      DB.settings.driveLastSync=Date.now();
-      DB.settings.driveFileId=resp.id;
-      save();
-      document.getElementById('driveSyncStatus').textContent='Backed up just now';
-      toast('success','Backed up to Google Drive ☁️','',2000);
-    }
+    const resp=await driveFetch(url,{method:found?'PATCH':'POST',body:form}).then(r=>r.json());
+    DB.settings.driveLastSync=Date.now();
+    DB.settings.driveFileId=resp.id;
+    await save();updateDriveSettingsUI();
+    toast('success','Backed up to Google Drive ☁️','',2000);
   }catch(e){
-    document.getElementById('driveSyncStatus').textContent='Backup failed — try again';
+    status.textContent='Backup failed. Try again.';
     toast('error','Backup failed',e.message,3000);
   }
 }
 
 async function driveRestore(){
-  if(!_driveToken){await signInWithGoogle();return;}
+  if(!_driveToken){signInWithGoogle(driveRestore);return;}
   try{
-    toast('info','Restoring from Drive…','This may take a moment.',2500);
-    const fid=DB.settings.driveFileId||_driveFileId;
-    if(!fid){toast('warning','No backup found on Drive','',2500);return;}
-    const blob=await fetch(
-      `https://www.googleapis.com/drive/v3/files/${fid}?alt=media`,
-      {headers:{Authorization:'Bearer '+_driveToken}}
-    ).then(r=>r.blob());
-    const data=await decompressBlob(blob);
-    DB.kids=data.kids||[];DB.arts=data.arts||[];
-    DB.settings=Object.assign(DB.settings,data.settings||{});
-    await save();renderGallery();
-    toast('success','Restored from Google Drive!','Your artwork is back.',3000);
+    const found=await findDriveBackup();
+    if(!found){toast('warning','No backup found on Google Drive','',3000);return;}
+    toast('info','Getting your backup…','This may take a moment.',2500);
+    const blob=await driveFetch(`https://www.googleapis.com/drive/v3/files/${found.id}?alt=media`).then(r=>r.blob());
+    mergeBackup(await decompressBlob(blob),()=>{DB.settings.driveLastSync=Date.now();save();updateDriveSettingsUI();});
   }catch(e){
     toast('error','Restore failed',e.message,3000);
   }
 }
 
-// Auto-backup after every save if Drive is enabled
-const _origSave=save;
-window._autoBackupTimer=null;
-// Wrap save to trigger Drive backup 30s after last change (debounced)
-// We do this after the main save function is defined — see init
-
-
 // Drive settings buttons
-document.getElementById('driveBackupNowBtn').addEventListener('click',driveBackupNow);
+document.getElementById('driveBackupNowBtn').addEventListener('click',()=>driveBackupNow());
+document.getElementById('driveRestoreBtn').addEventListener('click',()=>{closeSettings();driveRestore();});
 document.getElementById('driveSignOutBtn').addEventListener('click',()=>{
-  showConfirm('☁️','Sign out of Google Drive?','Your local data stays safe. Future changes will not be backed up automatically.',signOutGoogle);
+  showConfirm('☁️','Sign out of Google Drive?','Your artwork stays on this phone.',signOutGoogle);
 });
 
 /* ══ GOOGLE CAST (Chromecast / Nest Hub) ════════════════════════
@@ -5327,10 +5091,6 @@ function applySettings(){
     document.documentElement.style.setProperty('--accent',colors[DB.settings.accent]);
     document.getElementById('accentSel').value=DB.settings.accent;
   }
-  if(DB.settings.unlockEdit){
-    document.getElementById('unlockToggle').checked=true;
-    document.getElementById('unlockModeInfo').style.display='block';
-  }
 }
 
 /* ══ INIT ══ */
@@ -5342,9 +5102,11 @@ function applySettings(){
   const _legacyKids=['id_1778912439937_hb6df','id_1778912514573_ooye9'];
   if(DB.arts.some(a=>/^art_s\d/.test(a.id))||DB.kids.some(k=>_legacyKids.includes(k.id))){
     DB.arts=DB.arts.filter(a=>!/^art_s\d/.test(a.id));
-    DB.kids=DB.kids.filter(k=>!_legacyKids.includes(k.id));
+    DB.kids=DB.kids.filter(k=>!_legacyKids.includes(k.id)||artsForKid(k.id).length);
     save();
   }
+  const fixed=repairOrphans();
+  if(fixed){save();setTimeout(()=>toast('success','Artwork reconnected',fixed+' piece'+(fixed!==1?'s':'')+' linked to '+DB.kids[0].name+'.',4000),600);}
   const onboarded=isOnboarded();
   if(onboarded){
     document.getElementById('scr-intro').classList.remove('right');

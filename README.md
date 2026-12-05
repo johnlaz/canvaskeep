@@ -51,9 +51,9 @@ Because it does.
 
 ## What it does
 
-🎨 **Capture in seconds.** Photo, title, date — that's it. Notes optional. Your gallery starts empty — one tap on **Add First Artwork** and you're off.
+🎨 **Capture in seconds.** Take one photo or a whole stack, or split one photo into many. Your gallery starts empty — one tap on **Add First Artwork** and you're off.
 
-👧 **Organized around your kids.** Add each child once with their birthday and school start date. CanvasKeep figures out their age and grade for every piece automatically.
+👧 **Organized around your kids.** Add each child once with their birthday and current grade. CanvasKeep figures out their age and grade for every piece automatically.
 
 🏛️ **Studio mode.** A dark, ambient gallery view where each piece sits in a glowing purple frame with a museum plaque underneath. Swipe through the years. It is, frankly, beautiful.
 
@@ -145,6 +145,7 @@ Push to `main`; GitHub Pages serves it. When you change the app, bump `APP_VERSI
 
 ## Changelog
 
+- **1.4.0** Grade drop-down that advances each August, reconnects unlinked artwork, Google Drive restore, simpler Add Art, gallery and Settings cleanup, search and date fixes.
 - **1.3.1** Flattened the repo (icons, manifest, stray files), accessibility labels, README cleanup.
 - **1.3.0** Optional sample artwork, plain-language Backup / Restore, store screenshots, landing page and docs refresh.
 - **1.2.0** Empty first-run gallery with "Add First Artwork", normal back-button behavior, service worker update fix, icon corners filled.

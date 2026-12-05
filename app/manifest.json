@@ -45,8 +45,8 @@
       ]
     },
     {
-      "name": "Upload Artwork",
-      "short_name": "Upload",
+      "name": "Add Artwork",
+      "short_name": "Add Art",
       "description": "Add new artwork quickly",
       "url": "./index.html#upload",
       "icons": [
@@ -79,7 +79,7 @@
       "sizes": "1080x1920",
       "type": "image/png",
       "form_factor": "narrow",
-      "label": "Add artwork one at a time or in batches"
+      "label": "Take photos or split one photo into many"
     },
     {
       "src": "shot-4-backup.png",
